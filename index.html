@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta -->
+  <title>免费的行情网站WWW下载_奇幻修真经典|林雷成长之旅</title>
+  <meta name="description" content="免费的行情网站WWW下载是番茄小说平台极具人气的奇幻修真作品，完整讲述主角林雷从弱小平民一步步成长为至高存在的传奇旅程。页面提供免费的行情网站WWW下载全文阅读入口、角色深度解析、世界观速览及精彩衍生内容，助你轻松融入这个庞大而迷人的修真世界。立即开启，与林雷一同踏上冒险之路！">
+  <meta name="keywords" content="免费的行情网站WWW下载,盘龙全文阅读,盘龙林雷,盘龙番茄,免费的行情网站WWW下载下载,盘龙修真,盘龙经典">
+  <meta name="robots" content="index,follow">
+  <meta name="bingbot" content="index,follow">
+  <link rel="icon" href="/favicon.ico" type="image/x-icon">
+  <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* ========== CSS变量 ========== */
+    :root {
+      --primary: #2b1a4a;
+      --primary-light: #4a2d7a;
+      --accent: #f0a500;
+      --accent-light: #ffc55c;
+      --bg: #0f0a1a;
+      --bg-card: rgba(255,255,255,0.06);
+      --text: #f0e6ff;
+      --text-muted: #a89bc0;
+      --border: rgba(240,165,0,0.25);
+      --radius-lg: 24px;
+      --radius-pill: 70px;
+      --shadow: 0 8px 32px rgba(0,0,0,0.35);
+      --max-width: 1200px;
+      --font-size: 17px;
+      --line-height: 1.85;
+    }
+    /* ========== 全局重置 ========== */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      color: var(--text);
+      background: var(--bg);
+      overflow-x: hidden;
+      animation: fadeIn 0.8s ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    /* ========== 粒子画布 ========== */
+    #particles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      pointer-events: none;
+    }
+    /* ========== 导航栏 ========== */
+    .site-nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(15, 10, 26, 0.85);
+      backdrop-filter: blur(20px);
+      z-index: 100;
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 20px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      height: 42px;
+    }
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+    }
+    .logo-text {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: 1px;
+    }
+    .nav-menu {
+      display: flex;
+      list-style: none;
+      gap: 32px;
+    }
+    .nav-menu a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 15px;
+      transition: color 0.3s;
+      font-weight: 500;
+    }
+    .nav-menu a:hover {
+      color: var(--accent);
+    }
+    /* ========== Banner ========== */
+    .hero {
+      height: 65vh;
+      min-height: 600px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1038 0%, #2b1a4a 50%, #3a2568 100%);
+      position: relative;
+      overflow: hidden;
+      padding: 80px 20px 40px;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, rgba(240,165,0,0.25) 0%, transparent 70%);
+      border-radius: 50%;
+      top: 20%;
+      left: 15%;
+      animation: floatGlow 6s ease-in-out infinite alternate;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(100,50,180,0.3) 0%, transparent 70%);
+      border-radius: 50%;
+      bottom: 15%;
+      right: 10%;
+      animation: floatGlow 8s ease-in-out infinite alternate-reverse;
+    }
+    @keyframes floatGlow {
+      from { transform: scale(1); opacity: 0.8; }
+      to { transform: scale(1.15); opacity: 1; }
+    }
+    .hero-inner {
+      max-width: var(--max-width);
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 60px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-left {
+      flex: 1;
+    }
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255,255,255,0.15);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 14px;
+      color: #fff;
+      margin-bottom: 24px;
+      backdrop-filter: blur(10px);
+    }
+    .hero-tag i {
+      margin-right: 6px;
+      color: var(--accent);
+    }
+    .hero-left h1 {
+      font-size: 52px;
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      letter-spacing: 2px;
+    }
+    .hero-desc {
+      color: rgba(255,255,255,0.7);
+      font-size: 16px;
+      line-height: 1.8;
+      max-width: 460px;
+      margin-bottom: 26px;
+    }
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .hero-tags span {
+      background: rgba(255,255,255,0.12);
+      border-radius: 50px;
+      padding: 5px 16px;
+      font-size: 13px;
+      color: rgba(255,255,255,0.85);
+      backdrop-filter: blur(5px);
+    }
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #1a1038;
+      border: none;
+      border-radius: 50px;
+      padding: 14px 36px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 4px 20px rgba(240,165,0,0.3);
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 30px rgba(240,165,0,0.45);
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 50px;
+      padding: 14px 36px;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s;
+      backdrop-filter: blur(10px);
+    }
+    .btn-secondary:hover {
+      background: rgba(255,255,255,0.2);
+      transform: translateY(-3px);
+    }
+    .hero-right {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .display-window {
+      width: 480px;
+      background: #1e1530;
+      border: 2px solid rgba(255,255,255,0.15);
+      border-radius: 16px;
+      padding: 0;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+      overflow: hidden;
+    }
+    .window-bar {
+      background: #2a1e40;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .window-bar .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .window-bar .dot.r { background: #ff5f57; }
+    .window-bar .dot.y { background: #ffbd2e; }
+    .window-bar .dot.g { background: #28c840; }
+    .window-content {
+      display: flex;
+      padding: 24px 20px;
+      gap: 18px;
+      align-items: center;
+    }
+    .win-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      width: 100px;
+    }
+    .win-left i {
+      font-size: 40px;
+      color: var(--accent);
+    }
+    .win-left span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .win-mid {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .win-right {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .win-right .data-item {
+      text-align: left;
+    }
+    .win-right .data-item .label {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+    .win-right .data-item .value {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    /* ========== 通用Section样式 ========== */
+    .section {
+      padding: 80px 20px;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .section-header h2 {
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+    .section-header .sub-title {
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+    .section-header .divider {
+      width: 60px;
+      height: 4px;
+      background: var(--accent);
+      border-radius: 4px;
+      margin: 20px auto 0;
+    }
+    /* ========== 核心优势 ========== */
+    #section-advantage {
+      position: relative;
+    }
+    .advantage-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    .advantage-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius-pill);
+      padding: 40px 34px;
+      text-align: center;
+      transition: all 0.4s;
+      backdrop-filter: blur(10px);
+    }
+    .advantage-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow);
+      border-color: var(--accent);
+    }
+    .advantage-card .icon-wrap {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #ff6b6b);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      color: #fff;
+      margin: 0 auto 24px;
+    }
+    .advantage-card .adv-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+    .advantage-card .adv-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+    /* ========== 精选视频 ========== */
+    #section-video {
+      background: var(--bg);
+    }
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .video-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.08);
+      transition: all 0.4s;
+      backdrop-filter: blur(10px);
+    }
+    .video-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+      border-color: var(--accent);
+    }
+    .video-thumbnail {
+      position: relative;
+      padding: 60px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-thumbnail .cat-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(0,0,0,0.55);
+      color: #fff;
+      font-size: 12px;
+      padding: 4px 12px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      backdrop-filter: blur(5px);
+    }
+    .play-btn {
+      width: 56px;
+      height: 56px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 20px;
+      transition: all 0.3s;
+      backdrop-filter: blur(10px);
+    }
+    .play-btn:hover {
+      background: rgba(240,165,0,0.8);
+      transform: scale(1.1);
+    }
+    .video-duration {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 20px;
+    }
+    .video-info {
+      padding: 20px 22px 24px;
+    }
+    .video-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 10px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .video-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 14px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .video-meta {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .video-meta span {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .video-meta i {
+      color: var(--accent);
+      margin-right: 4px;
+    }
+    .video-tags {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .tag-video {
+      background: var(--accent);
+      color: #1a1038;
+      font-size: 12px;
+      padding: 3px 12px;
+      border-radius: 50px;
+      font-weight: 600;
+    }
+    .tag {
+      background: rgba(255,255,255,0.1);
+      color: var(--text-muted);
+      font-size: 12px;
+      padding: 3px 12px;
+      border-radius: 50px;
+    }
+    /* ========== 相关资讯 ========== */
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      grid-auto-rows: 1fr;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .news-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid rgba(255,255,255,0.08);
+      transition: all 0.4s;
+      display: flex;
+      flex-direction: column;
+      min-height: 300px;
+      backdrop-filter: blur(10px);
+    }
+    .news-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+      border-color: var(--accent);
+    }
+    .news-date {
+      font-size: 13px;
+      color: var(--accent);
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+    .news-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      min-height: 48px;
+    }
+    .news-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      flex: 1;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .news-link {
+      margin-top: auto;
+      font-size: 14px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+      display: inline-block;
+    }
+    .news-link:hover {
+      color: var(--accent-light);
+    }
+    /* ========== FAQ ========== */
+    .faq-list {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .faq-card {
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      margin-bottom: 18px;
+      border: 1px solid rgba(255,255,255,0.08);
+      overflow: hidden;
+      transition: all 0.4s;
+      backdrop-filter: blur(10px);
+    }
+    .faq-card:hover {
+      box-shadow: var(--shadow);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .faq-question {
+      display: flex;
+      align-items: center;
+      padding: 24px 28px;
+      cursor: pointer;
+      gap: 16px;
+      user-select: none;
+    }
+    .faq-question i {
+      color: var(--accent);
+      font-size: 22px;
+      width: 24px;
+      text-align: center;
+    }
+    .faq-question h3 {
+      flex: 1;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0;
+    }
+    .faq-toggle {
+      color: var(--text-muted);
+      font-size: 18px;
+      transition: transform 0.3s;
+    }
+    .faq-card.active .faq-toggle {
+      transform: rotate(180deg);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+    }
+    .faq-card.active .faq-answer {
+      max-height: 1000px;
+    }
+    .faq-answer-inner {
+      padding: 0 28px 24px 68px;
+    }
+    .faq-answer-inner p {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 16px;
+    }
+    .faq-answer-inner p::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    /* ========== 评论 ========== */
+    #section-comment .comment-container {
+      display: flex;
+      gap: 30px;
+      align-items: stretch;
+    }
+    .comment-form-box {
+      width: 380px;
+      flex-shrink: 0;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      border: 1px solid rgba(255,255,255,0.08);
+      height: fit-content;
+    }
+    .comment-form-box input,
+    .comment-form-box textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 14px 18px;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 16px;
+      font-family: inherit;
+      resize: vertical;
+      transition: border-color 0.3s;
+    }
+    .comment-form-box input:focus,
+    .comment-form-box textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+    .comment-form-box textarea {
+      min-height: 120px;
+    }
+    .btn-submit {
+      background: var(--accent);
+      color: #1a1038;
+      border: none;
+      border-radius: 50px;
+      padding: 12px 28px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-submit:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(240,165,0,0.3);
+    }
+    .comment-list-box {
+      flex: 1;
+      background: var(--bg-card);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      border: 1px solid rgba(255,255,255,0.08);
+      max-height: 600px;
+      overflow-y: auto;
+    }
+    .comment-item {
+      padding: 18px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .comment-item:last-child {
+      border-bottom: none;
+    }
+    .comment-user {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .comment-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), #4a2d7a);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #fff;
+      font-weight: 700;
+    }
+    .comment-nickname {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .comment-time {
+      margin-left: auto;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .comment-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 11px;
+      padding: 2px 10px;
+      border-radius: 50px;
+      background: rgba(240,165,0,0.15);
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .comment-content {
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.7;
+      margin-bottom: 10px;
+    }
+    .comment-actions {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+    }
+    .comment-actions span {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+    }
+    .comment-actions span:hover {
+      color: var(--accent);
+    }
+    .comment-list-tip {
+      text-align: center;
+      padding-top: 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    .comment-list-tip i {
+      display: block;
+      margin-top: 6px;
+      animation: bounceDown 2s infinite;
+    }
+    @keyframes bounceDown {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(6px); }
+    }
+    /* ========== 页脚 ========== */
+    .site-footer {
+      background: #0a0714;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    .footer-inner p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+    .footer-inner .copyright {
+      margin-bottom: 8px;
+    }
+    /* ========== 响应式 ========== */
+    @media (max-width: 1024px) {
+      .hero-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+      }
+      .hero-left {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .hero-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hero-right {
+        width: 100%;
+      }
+      .advantage-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .video-grid,
+      .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .comment-container {
+        flex-direction: column;
+      }
+      .comment-form-box {
+        width: 100%;
+      }
+      .display-window {
+        width: 100%;
+        max-width: 480px;
+      }
+    }
+    @media (max-width: 640px) {
+      .hero {
+        height: auto;
+        min-height: 600px;
+        padding: 100px 16px 40px;
+      }
+      .hero-left h1 {
+        font-size: 34px;
+      }
+      .hero-tags {
+        justify-content: center;
+      }
+      .hero-btns {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+      }
+      .advantage-grid,
+      .video-grid,
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+      .section {
+        padding: 60px 16px;
+      }
+      .section-header h2 {
+        font-size: 28px;
+      }
+      .nav-menu {
+        display: none;
+      }
+      .logo-text {
+        font-size: 18px;
+      }
+      .win-content {
+        flex-direction: column;
+      }
+      .win-left {
+        width: auto;
+        flex-direction: row;
+        gap: 12px;
+      }
+      .faq-answer-inner {
+        padding-left: 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+<!-- 粒子背景画布 -->
+<canvas id="particles"></canvas>
+<!-- ========== 1. 固定导航栏 ========== -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="1" width="40" height="40" rx="8" stroke="#f0a500" stroke-width="2"/>
+        <path d="M12 12 L30 12 L30 30 L12 30 Z" stroke="#f0e6ff" stroke-width="2" fill="rgba(240,165,0,0.15)"/>
+        <path d="M16 18 L26 18 M16 23 L24 23 M16 28 L22 28" stroke="#f0a500" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <span class="logo-text">免费的行情网站WWW下载</span>
+    </div>
+    <ul class="nav-menu">
+      <li><a href="#hero">首页</a></li>
+      <li><a href="#section-advantage">核心优势</a></li>
+      <li><a href="#section-video">精选视频</a></li>
+      <li><a href="#section-news">相关资讯</a></li>
+      <li><a href="#section-faq">FAQ</a></li>
+      <li><a href="#section-comment">评论区</a></li>
+    </ul>
+  </div>
+</nav>
+<!-- ========== 2. 首屏Banner ========== -->
+<section class="hero" id="hero">
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-tag"><i class="fas fa-book-open"></i> 奇幻修真 · 经典再现</div>
+      <h1>免费的行情网站WWW下载<br>修炼一途的问鼎之路</h1>
+      <p class="hero-desc">跟随林雷的脚步，从玉兰大陆的平凡少年到执掌规则之力的至高神。一部承载无数读者青春记忆的玄幻史诗，在此为你徐徐展开。</p>
+      <div class="hero-tags">
+        <span>全文阅读</span>
+        <span>角色解析</span>
+        <span>世界观</span>
+        <span>衍生资讯</span>
+      </div>
+      <div class="hero-btns">
+        <button class="btn-primary"><i class="fas fa-play" style="margin-right:6px;"></i>开始阅读</button>
+        <button class="btn-secondary"><i class="fas fa-compass" style="margin-right:6px;"></i>探索世界</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="display-window">
+        <div class="window-bar">
+          <span class="dot r"></span>
+          <span class="dot y"></span>
+          <span class="dot g"></span>
+        </div>
+        <div class="window-content">
+          <div class="win-left">
+            <i class="fas fa-dragon"></i>
+            <span>盘龙 · 书库</span>
+          </div>
+          <div class="win-mid">
+            <svg width="120" height="120" viewBox="0 0 120 120">
+              <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+              <circle cx="60" cy="60" r="52" fill="none" stroke="#f0a500" stroke-width="8" stroke-linecap="round"
+                stroke-dasharray="326" stroke-dashoffset="98" transform="rotate(-90 60 60)">
+                <animate attributeName="stroke-dashoffset" from="326" to="98" dur="2s" fill="freeze"/>
+              </circle>
+              <text x="60" y="66" text-anchor="middle" font-size="22" font-weight="bold" fill="#f0e6ff">70%</text>
+              <text x="60" y="82" text-anchor="middle" font-size="10" fill="#a89bc0">阅读进度</text>
+            </svg>
+          </div>
+          <div class="win-right">
+            <div class="data-item"><span class="label">总章节</span><span class="value">1426章</span></div>
+            <div class="data-item"><span class="label">总字数</span><span class="value">297.3万</span></div>
+            <div class="data-item"><span class="label">主角</span><span class="value">林雷</span></div>
+            <div class="data-item"><span class="label">人气值</span><span class="value">2.1亿</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========== 3. 核心优势模块 ========== -->
+<section id="section-advantage" class="section">
+  <div class="section-header">
+    <h2>为什么选择免费的行情网站WWW下载</h2>
+    <p class="sub-title">全方位沉浸式阅读体验，带你领略奇幻修真的独特魅力</p>
+    <div class="divider"></div>
+  </div>
+  <div class="advantage-grid">
+    <div class="advantage-card">
+      <div class="icon-wrap"><i class="fas fa-book"></i></div>
+      <h3 class="adv-title">全本收录</h3>
+      <p class="adv-desc">完整收录免费的行情网站WWW下载全部正文章节，随时随地畅享极致阅读，永不担心错过任何精彩内容。</p>
+    </div>
+    <div class="advantage-card">
+      <div class="icon-wrap"><i class="fas fa-user-circle"></i></div>
+      <h3 class="adv-title">角色剖析</h3>
+      <p class="adv-desc">深度解析林雷、贝贝等核心角色的成长弧光与性格细节，领悟每个角色背后隐藏的情感力量。</p>
+    </div>
+    <div class="advantage-card">
+      <div class="icon-wrap"><i class="fas fa-globe-asia"></i></div>
+      <h3 class="adv-title">世界观速览</h3>
+      <p class="adv-desc">从玉兰大陆到四大至高神位面，清晰梳理盘龙世界的宏大格局、等级体系与力量源头。</p>
+    </div>
+    <div class="advantage-card">
+      <div class="icon-wrap"><i class="fas fa-link"></i></div>
+      <h3 class="adv-title">衍生拓展</h3>
+      <p class="adv-desc">串联番茄宇宙其他经典作品，发现隐藏联动彩蛋，感受同一世界观下更大的奇幻叙事版图。</p>
+    </div>
+    <div class="advantage-card">
+      <div class="icon-wrap"><i class="fas fa-mobile-alt"></i></div>
+      <h3 class="adv-title">沉浸阅读</h3>
+      <p class="adv-desc">精心调校的阅读排版，支持暗色模式与多种字号调节，为你打造专注舒适的移动阅读空间。</p>
+    </div>
+    <div class="advantage-card">
+      <div class="icon-wrap"><i class="fas fa-bolt"></i></div>
+      <h3 class="adv-title">实时更新</h3>
+      <p class="adv-desc">持续追踪小说热点动态、书迷社区讨论与IP衍生消息，第一时间掌握盘龙相关的一切内容。</p>
+    </div>
+  </div>
+</section>
+<!-- ========== 4. 精选视频模块 ========== -->
+<section id="section-video" class="section">
+  <div class="section-header">
+    <h2>精选<span style="color:var(--accent);">视频</span>内容</h2>
+    <p class="sub-title">深度解读与精彩盘点，换一种方式读懂盘龙</p>
+  </div>
+  <div class="video-grid">
+    <div class="video-card">
+      <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a1038,#4a2d7a);">
+        <span class="cat-tag"><i class="fas fa-film"></i> 剧情解析</span>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <span class="video-duration">12:45</span>
+      </div>
+      <div class="video-info">
+        <h3 class="video-title">免费的行情网站WWW下载剧情全解析：从玉兰到至高神位面</h3>
+        <p class="video-desc">全面梳理免费的行情网站WWW下载主线剧情，带你一口气看懂林雷的传奇旅程与多元位面冒险。</p>
+        <div class="video-meta">
+          <span><i class="fas fa-eye"></i> 23.5万</span>
+          <span><i class="fas fa-thumbs-up"></i> 1.2万</span>
+        </div>
+        <div class="video-tags">
+          <span class="tag-video">主推</span>
+          <span class="tag-video">必看</span>
+        </div>
+      </div>
+    </div>
+    <div class="video-card">
+      <div class="video-thumbnail" style="background:linear-gradient(135deg,#2d1b4e,#6b4d8a);">
+        <span class="cat-tag"><i class="fas fa-user"></i> 角色成长</span>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <span class="video-duration">08:30</span>
+      </div>
+      <div class="video-info">
+        <h3 class="video-title">林雷角色成长全记录：从平凡少年到逆天神主</h3>
+        <p class="video-desc">一步步回顾林雷的热血成长史，从废物少爷到龙血战士再到掌控一切的主宰。</p>
+        <div class="video-meta">
+          <span><i class="fas fa-eye"></i> 18.9万</span>
+          <span><i class="fas fa-thumbs-up"></i> 9568</span>
+        </div>
+        <div class="video-tags">
+          <span class="tag-video">深度</span>
+          <span class="tag">角色</span>
+        </div>
+      </div>
+    </div>
+    <div class="video-card">
+      <div class="video-thumbnail" style="background:linear-gradient(135deg,#0f3460,#1a6b8a);">
+        <span class="cat-tag"><i class="fas fa-layer-group"></i> 世界观</span>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <span class="video-duration">15:20</span>
+      </div>
+      <div class="video-info">
+        <h3 class="video-title">盘龙世界等级体系详解：物质位面到至高神</h3>
+        <p class="video-desc">一图看懂盘龙世界的修炼体系、位面层级与神格进化路径，快速入门不迷路。</p>
+        <div class="video-meta">
+          <span><i class="fas fa-eye"></i> 15.2万</span>
+          <span><i class="fas fa-thumbs-up"></i> 8234</span>
+        </div>
+        <div class="video-tags">
+          <span class="tag-video">科普</span>
+          <span class="tag-video">必看</span>
+        </div>
+      </div>
+    </div>
+    <div class="video-card">
+      <div class="video-thumbnail" style="background:linear-gradient(135deg,#601010,#a03030);">
+        <span class="cat-tag"><i class="fas fa-fire"></i> 名场面</span>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <span class="video-duration">10:15</span>
+      </div>
+      <div class="video-info">
+        <h3 class="video-title">免费的行情网站WWW下载经典战斗TOP10热血盘点</h3>
+        <p class="video-desc">精选免费的行情网站WWW下载中最燃的十场大战，每一帧都是名场面，每一战都令人心跳加速。</p>
+        <div class="video-meta">
+          <span><i class="fas fa-eye"></i> 32.7万</span>
+          <span><i class="fas fa-thumbs-up"></i> 2.1万</span>
+        </div>
+        <div class="video-tags">
+          <span class="tag-video">热血</span>
+          <span class="tag">盘点</span>
+        </div>
+      </div>
+    </div>
+    <div class="video-card">
+      <div class="video-thumbnail" style="background:linear-gradient(135deg,#1a3a2a,#2a6a4a);">
+        <span class="cat-tag"><i class="fas fa-link"></i> 宇宙联动</span>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <span class="video-duration">07:45</span>
+      </div>
+      <div class="video-info">
+        <h3 class="video-title">番茄宇宙联动：盘龙与星辰变的隐藏关系</h3>
+        <p class="video-desc">揭秘免费的行情网站WWW下载与番茄其他作品之间共享的世界观联动彩蛋，带你探索鸿蒙空间。</p>
+        <div class="video-meta">
+          <span><i class="fas fa-eye"></i> 12.4万</span>
+          <span><i class="fas fa-thumbs-up"></i> 6789</span>
+        </div>
+        <div class="video-tags">
+          <span class="tag-video">彩蛋</span>
+          <span class="tag">深度</span>
+        </div>
+      </div>
+    </div>
+    <div class="video-card">
+      <div class="video-thumbnail" style="background:linear-gradient(135deg,#4a2a0a,#8a5a1a);">
+        <span class="cat-tag"><i class="fas fa-heart"></i> 萌宠</span>
+        <div class="play-btn"><i class="fas fa-play"></i></div>
+        <span class="video-duration">05:30</span>
+      </div>
+      <div class="video-info">
+        <h3 class="video-title">贝贝高光时刻合集：噬神鼠的萌与勇</h3>
+        <p class="video-desc">盘点贝贝在盘龙中的可爱瞬间与霸气战斗，萌力全开，热血满分。</p>
+        <div class="video-meta">
+          <span><i class="fas fa-eye"></i> 20.1万</span>
+          <span><i class="fas fa-thumbs-up"></i> 1.5万</span>
+        </div>
+        <div class="video-tags">
+          <span class="tag-video">萌宠</span>
+          <span class="tag">精华</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========== 5. 相关资讯模块 ========== -->
+<section id="section-news" class="section">
+  <div class="section-header">
+    <h2>相关资讯</h2>
+    <p class="sub-title">免费的行情网站WWW下载最新动态与圈内热议</p>
+    <div class="divider"></div>
+  </div>
+  <div class="news-grid">
+    <div class="news-card">
+      <span class="news-date">2026-05-28</span>
+      <h3 class="news-title">免费的行情网站WWW下载阅读量再创新高 奇幻修真热潮持续升温</h3>
+      <p class="news-desc">数据显示，免费的行情网站WWW下载在平台上的日阅读量近日突破新高，再次印证其作为奇幻修真经典的持久魅力。</p>
+      <a href="#" class="news-link">查看详情 →</a>
+    </div>
+    <div class="news-card">
+      <span class="news-date">2026-05-22</span>
+      <h3 class="news-title">书迷票选最爱角色：林雷高票领跑 贝贝紧随其后</h3>
+      <p class="news-desc">在近期发起的人气角色投票活动中，主角林雷以碾压性优势位居榜首，贝贝位列第二。</p>
+      <a href="#" class="news-link">查看详情 →</a>
+    </div>
+    <div class="news-card">
+      <span class="news-date">2026-05-15</span>
+      <h3 class="news-title">盘龙动画化呼声高涨 粉丝期待视觉化盛宴</h3>
+      <p class="news-desc">随着国内动画制作水平提升，越来越多的书迷呼吁将免费的行情网站WWW下载动画化，相关话题阅读量破亿。</p>
+      <a href="#" class="news-link">查看详情 →</a>
+    </div>
+    <div class="news-card">
+      <span class="news-date">2026-05-08</span>
+      <h3 class="news-title">创意无界：书迷自制盘龙同人桌游走红网络</h3>
+      <p class="news-desc">一组由资深书迷共同设计的盘龙主题桌游在社交媒体上引发热议，精致配套设计令人惊艳。</p>
+      <a href="#" class="news-link">查看详情 →</a>
+    </div>
+    <div class="news-card">
+      <span class="news-date">2026-04-30</span>
+      <h3 class="news-title">番茄宇宙联动活动开启 多部经典作品共贺新篇</h3>
+      <p class="news-desc">番茄小说平台近日宣布开启番茄宇宙联动活动，免费的行情网站WWW下载将与其他经典作品展开跨书互动。</p>
+      <a href="#" class="news-link">查看详情 →</a>
+    </div>
+    <div class="news-card">
+      <span class="news-date">2026-04-25</span>
+      <h3 class="news-title">免费的行情网站WWW下载海外人气飙升 翻译版评论区感人刷屏</h3>
+      <p class="news-desc">免费的行情网站WWW下载海外翻译版持续连载中，来自世界各地的读者在评论区留下真挚好评与私藏感悟。</p>
+      <a href="#" class="news-link">查看详情 →</a>
+    </div>
+  </div>
+</section>
+<!-- ========== 6. 常见问题FAQ模块 ========== -->
+<section id="section-faq" class="section">
+  <div class="section-header">
+    <h2>免费的行情网站WWW下载常见问题</h2>
+    <p class="sub-title">关于世界观、角色与名场面的深度解答</p>
+    <div class="divider"></div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-card active">
+      <div class="faq-question">
+        <i class="fas fa-globe"></i>
+        <h3>免费的行情网站WWW下载的核心世界观是怎样的？</h3>
+        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <p>免费的行情网站WWW下载以玉兰大陆为起点，逐步展开至地狱、冥界等多元位面，空间层次极其丰富。</p>
+          <p>世界观融合了西方魔法与东方修真元素，形成了独树一帜的奇幻体系风格。</p>
+          <p>四大至高神（光明、黑暗、命运、生命）掌控规则，构建了严谨的力量层次与秩序。</p>
+          <p>物质位面、地狱位面、至高神位面层层递进，每个位面都有完整的生态与法则。</p>
+          <p>血脉、神格、神兵等设定丰富多样，共同构筑了立体的修炼晋升体系。</p>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <div class="faq-question">
+        <i class="fas fa-user-ninja"></i>
+        <h3>林雷的成长路径经历了哪些关键阶段？</h3>
+        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <p>从龙血战士家族的少年起步，早期饱受质疑但凭借毅力不断突破自我极限。</p>
+          <p>在魔兽山脉冒险中逐步觉醒龙血战士血脉，实力实现飞跃式的突飞猛进。</p>
+          <p>踏入普昂帝国后，卷入家族与帝国的权力漩涡，在斗争中快速成长起来。</p>
+          <p>获得四神兽血脉传承，超越家族历史，成为龙血战士一族的传奇人物。</p>
+          <p>飞升至高神位面后，历经万千劫难，最终掌控规则之力成为主宰级存在。</p>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <div class="faq-question">
+        <i class="fas fa-dog"></i>
+        <h3>贝贝为什么被称为最佳神兽伙伴？</h3>
+        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <p>贝贝是噬神鼠一族的后裔，拥有吞噬神格的独特天赋能力，战力惊人。</p>
+          <p>与林雷从幼年起相伴成长，感情深厚远超主仆，是真正的生死之交。</p>
+          <p>多次在关键时刻救下林雷，是战斗中最可靠、最值得信赖的臂助伙伴。</p>
+          <p>性格活泼可爱且极具灵性，为紧张刺激的冒险旅程增添了许多欢乐色彩。</p>
+          <p>进化到至高神层次后依然默默守护在林雷身边，诠释了忠诚与情义的力量。</p>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <div class="faq-question">
+        <i class="fas fa-cubes"></i>
+        <h3>免费的行情网站WWW下载在番茄宇宙中占据怎样的地位？</h3>
+        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <p>免费的行情网站WWW下载是番茄（我吃西红柿）创作生涯中的里程碑式代表作，人气经久不衰。</p>
+          <p>与《星辰变》《吞噬星空》等经典作品共同构筑了宏大的鸿蒙宇宙体系观。</p>
+          <p>作品中出现的鸿蒙空间连接了多部小说的世界观，是联动的重要枢纽。</p>
+          <p>林雷在鸿蒙空间与其他作品主角（如秦羽）有过跨书互动与惊喜同框。</p>
+          <p>盘龙为整个番茄宇宙奠定了坚实的奇幻基础，衍生价值与影响力深远。</p>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <div class="faq-question">
+        <i class="fas fa-sword"></i>
+        <h3>免费的行情网站WWW下载有哪些让人津津乐道的经典名场面？</h3>
+        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <p>林雷在魔兽山脉初次完成龙血变身，血脉觉醒的冲击感震撼了无数读者。</p>
+          <p>圣域大战中林雷一怒冲冠为红颜，情绪爆发与战斗力的飙升令人难忘。</p>
+          <p>林雷与贝贝并肩对抗冥界强者的场景，默契配合展现了羁绊的力量。</p>
+          <p>四神兽血脉觉醒时悲壮的传承仪式，蕴含了沉重的历史使命与牺牲精神。</p>
+          <p>林雷打破命运禁锢的终极一战，以不屈意志对抗规则，成就了全书的最高潮。</p>
+        </div>
+      </div>
+    </div>
+    <div class="faq-card">
+      <div class="faq-question">
+        <i class="fas fa-users"></i>
+        <h3>免费的行情网站WWW下载最适合哪些类型的读者阅读？</h3>
+        <span class="faq-toggle"><i class="fas fa-chevron-down"></i></span>
+      </div>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">
+          <p>喜欢热血成长故事的读者不容错过，林雷的逆袭之路充满激励人心的力量。</p>
+          <p>对西方奇幻与东方修真融合设定感兴趣的读者，会在盘龙中找到新颖体验。</p>
+          <p>钟爱忠诚伙伴情谊的读者会被贝贝与林雷的羁绊深深打动。</p>
+          <p>追求宏大世界观与严谨力量体系的读者，能在这里得到极大满足。</p>
+          <p>喜爱番茄作品或想入坑玄幻小说的新手，盘龙是非常合适的入门首选。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========== 7. 评论留言模块 ========== -->
+<section id="section-comment" class="section">
+  <div class="section-header">
+    <h2>书迷评论区</h2>
+    <p class="sub-title">来自五湖四海的书迷声音</p>
+    <div class="divider"></div>
+  </div>
+  <div class="comment-container" style="max-width:var(--max-width);margin:0 auto;">
+    <div class="comment-form-box">
+      <h3 style="font-size:18px;margin-bottom:20px;color:var(--text);"><i class="fas fa-pen" style="color:var(--accent);margin-right:6px;"></i>发布留言</h3>
+      <input type="text" placeholder="你的昵称" maxlength="12">
+      <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+      <button class="btn-submit"><i class="fas fa-arrow-up"></i> 发布留言</button>
+    </div>
+    <div class="comment-list-box" id="commentList">
+      <!-- JS动态渲染评论列表 -->
+      <div class="comment-list-tip" style="padding-top:20px;text-align:center;color:var(--text-muted);font-size:13px;">
+        <i class="fas fa-spinner fa-spin"></i> 评论加载中...
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ========== 8. 页脚版权 ========== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="copyright">© 2026 免费的行情网站WWW下载粉丝站 · 尊重原著，热爱创作</p>
+    <p>本站内容仅供交流学习，无意侵犯任何版权。若你有任何疑问，请通过邮箱联系我们。</p>
+    <p style="margin-top:10px;font-size:12px;">免责声明：本站为非官方同人站点，与番茄小说平台无直接合作关系。所有版权归原作者及平台所有。</p>
+  </div>
+</footer>
+<!-- ========== 结构化数据 SEO ========== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "免费的行情网站WWW下载的核心世界观是怎样的？",
+      "acceptedAnswer": {"@type": "Answer", "text": "免费的行情网站WWW下载以玉兰大陆为起点，逐步展开至地狱、冥界等多元位面。世界观融合西方魔法与东方修真元素，四大至高神掌控规则，物质位面、地狱位面、至高神位面层层递进，构建了严谨的力量层次与修炼体系。"}
+    },
+    {
+      "@type": "Question",
+      "name": "林雷的成长路径经历了哪些关键阶段？",
+      "acceptedAnswer": {"@type": "Answer", "text": "林雷从龙血战士家族的少年起步，在魔兽山脉冒险中觉醒血脉，踏入普昂帝国卷入权力漩涡，获得四神兽血脉传承，最终飞升至高神位面掌控规则之力。"}
+    },
+    {
+      "@type": "Question",
+      "name": "贝贝为什么被称为最佳神兽伙伴？",
+      "acceptedAnswer": {"@type": "Answer", "text": "贝贝是噬神鼠后裔，拥有吞噬神格的天赋，与林雷从小相伴成长，多次在关键时刻救下林雷，性格活泼可爱，进化到至高神后依然守护林雷，诠释了忠诚与情义。"}
+    },
+    {
+      "@type": "Question",
+      "name": "免费的行情网站WWW下载在番茄宇宙中占据怎样的地位？",
+      "acceptedAnswer": {"@type": "Answer", "text": "免费的行情网站WWW下载是番茄的代表作之一，与《星辰变》《吞噬星空》等共同构成鸿蒙宇宙。鸿蒙空间连接多部作品，林雷与其他作品主角有过互动，盘龙为番茄宇宙奠定了奇幻基础。"}
+    },
+    {
+      "@type": "Question",
+      "name": "免费的行情网站WWW下载有哪些经典名场面？",
+      "acceptedAnswer": {"@type": "Answer", "text": "包括林雷初次龙血变身、圣域大战一怒冲冠为红颜、与贝贝并肩对抗冥界强者、四神兽血脉觉醒的悲壮传承、打破命运禁锢的终极一战等。"}
+    },
+    {
+      "@type": "Question",
+      "name": "免费的行情网站WWW下载适合哪些类型的读者？",
+      "acceptedAnswer": {"@type": "Answer", "text": "喜欢热血成长故事的读者、对西方奇幻与东方修真融合感兴趣的读者、钟爱伙伴情谊的读者、追求宏大世界观的读者，以及想入门玄幻小说的新手都适合阅读盘龙。"}
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "免费的行情网站WWW下载剧情全解析：从玉兰到至高神位面",
+  "description": "全面梳理免费的行情网站WWW下载主线剧情，带你一口气看懂林雷的传奇旅程与多元位面冒险。",
+  "thumbnailUrl": "https://panlong.example.com/thumb1.jpg",
+  "uploadDate": "2026-05-20",
+  "duration": "PT12M45S",
+  "interactionStatistic": {
+    "@type": "InteractionCounter",
+    "interactionType": { "@type": "WatchAction" },
+    "userInteractionCount": 235000
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "免费的行情网站WWW下载阅读量再创新高 奇幻修真热潮持续升温",
+  "description": "数据显示，免费的行情网站WWW下载在平台上的日阅读量近日突破新高，再次印证其作为奇幻修真经典的持久魅力。",
+  "datePublished": "2026-05-28",
+  "author": {"@type": "Person", "name": "盘龙书迷小编"}
+}
+</script>
+<!-- ========== 自定义JavaScript ========== -->
+<script>
+  // ===== 粒子背景效果 =====
+  (function() {
+    const canvas = document.getElementById('particles');
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let particles = [];
+    function resize() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+      initParticles();
+    }
+    function initParticles() {
+      const count = Math.min(80, Math.floor(window.innerWidth / 15));
+      particles = [];
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          vx: (Math.random() - 0.5) * 0.3,
+          vy: (Math.random() - 0.5) * 0.3,
+          r: Math.random() * 2 + 0.5,
+          alpha: Math.random() * 0.5 + 0.2
+        });
+      }
+    }
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        if (p.x < 0) p.x = canvas.width;
+        if (p.x > canvas.width) p.x = 0;
+        if (p.y < 0) p.y = canvas.height;
+        if (p.y > canvas.height) p.y = 0;
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(240,165,0,' + p.alpha + ')';
+        ctx.fill();
+      });
+      requestAnimationFrame(draw);
+    }
+    window.addEventListener('resize', resize);
+    resize();
+    draw();
+  })();
+  // ===== FAQ手风琴交互 =====
+  (function() {
+    const cards = document.querySelectorAll('.faq-card');
+    if (!cards.length) return;
+    cards.forEach(card => {
+      const question = card.querySelector('.faq-question');
+      question.addEventListener('click', function() {
+        const isActive = card.classList.contains('active');
+        // 折叠所有
+        cards.forEach(c => c.classList.remove('active'));
+        // 如果点击的不是当前激活的，展开它
+        if (!isActive) card.classList.add('active');
+      });
+    });
+  })();
+  // ===== 评论列表动态生成 =====
+  (function() {
+    const container = document.getElementById('commentList');
+    if (!container) return;
+    const comments = [
+      {nick:"书海拾贝", content:"林雷太帅了！从弱到强的成长看得我热血沸腾", tag:"热议", likes:324, replies:12},
+      {nick:"龙血战士粉丝", content:"贝贝简直是最佳神兽伙伴，又萌又强", tag:"热门", likes:218, replies:8},
+      {nick:"玉兰大陆行者", content:"盘龙的世界观太庞大了，每个位面都充满想象", tag:"观点", likes:452, replies:23},
+      {nick:"番茄十年老粉", content:"番茄的巅峰之作，百看不厌", tag:"好评", likes:189, replies:5},
+      {nick:"夜半读书人", content:"战斗描写超燃，每次看都起鸡皮疙瘩", tag:"热议", likes:267, replies:14},
+      {nick:"蓝茜党", content:"林雷和蓝茜的爱情线虽然不多但很动人", tag:"讨论", likes:176, replies:9},
+      {nick:"四神兽传人", content:"四神兽血脉设定太酷了", tag:"观点", likes:198, replies:7},
+      {nick:"玄幻书虫", content:"看完盘龙再看其他小说简直索然无味", tag:"热议", likes:543, replies:31},
+      {nick:"泪腺崩坏", content:"德林爷爷牺牲那段看哭了", tag:"精彩", likes:389, replies:16},
+      {nick:"地狱深渊", content:"地狱篇是最精彩的篇章没有之一", tag:"观点", likes:234, replies:11},
+      {nick:"第一次看玄幻", content:"第一次看玄幻小说就看哭了", tag:"好评", likes:156, replies:4},
+      {nick:"设定控", content:"盘龙的等级体系非常清晰严谨", tag:"理性", likes:145, replies:6},
+      {nick:"神格收集者", content:"贝贝吞噬神格的画面太震撼了", tag:"热门", likes:203, replies:10},
+      {nick:"龙血觉醒", content:"林雷的龙血变身帅炸了", tag:"热议", likes:312, replies:15},
+      {nick:"青春记忆", content:"这本书陪伴了我整个学生时代", tag:"催更", likes:478, replies:22},
+      {nick:"意犹未尽", content:"盘龙的结尾让人意犹未尽", tag:"讨论", likes:167, replies:8},
+      {nick:"建筑大师", content:"世界架构师级别的小说", tag:"观点", likes:198, replies:5},
+      {nick:"角色控", content:"每个角色都很立体不扁平", tag:"理性", likes:145, replies:3},
+      {nick:"唯一真神", content:"盘龙之后再无盘龙", tag:"热议", likes:623, replies:34},
+      {nick:"动画梦想家", content:"希望有生之年能看到动画化", tag:"催更", likes:287, replies:18},
+      {nick:"入坑作", content:"这本书让我爱上了玄幻小说", tag:"好评", likes:167, replies:6},
+      {nick:"冥界战神", content:"林雷在冥界大战的场面永生难忘", tag:"精彩", likes:278, replies:13},
+      {nick:"想象力天上", content:"番茄的想象力真的太丰富了", tag:"好评", likes:198, replies:4},
+      {nick:"百科全书", content:"盘龙的修炼体系可以出百科全书", tag:"观点", likes:219, replies:9},
+      {nick:"奶凶想象", content:"贝贝的配音我想象中应该是奶凶奶凶的", tag:"讨论", likes:134, replies:7},
+      {nick:"找到组织了", content:"终于找到组织大家一起讨论盘龙了", tag:"热议", likes:189, replies:11},
+      {nick:"普昂帝国", content:"普昂帝国的阴谋阳谋写得真好", tag:"理性", likes:156, replies:5},
+      {nick:"圣域强者", content:"圣域的强者对决太精彩了", tag:"精彩", likes:234, replies:12},
+      {nick:"规则之主", content:"林雷最后掌控规则的那段太燃了", tag:"热议", likes:345, replies:19},
+      {nick:"戒指记忆", content:"德林爷爷的戒指我一直记得", tag:"催更", likes:221, replies:8},
+      {nick:"系统建架构师", content:"免费的行情网站WWW下载的世界观设定非常系统", tag:"理性", likes:167, replies:6},
+      {nick:"熬夜冠军", content:"看盘龙的时候熬夜到凌晨三点", tag:"讨论", likes:298, replies:14},
+      {nick:"忠诚伙伴", content:"贝贝的忠诚真的让人感动", tag:"好评", likes:245, replies:9},
+      {nick:"血脉传承", content:"四神兽血脉传承的那段太震撼", tag:"精彩", likes:312, replies:16},
+      {nick:"宇宙观粉丝", content:"番茄宇宙的设定太酷了", tag:"观点", likes:178, replies:7},
+      {nick:"反复阅读", content:"这本书适合反复阅读", tag:"理性", likes:145, replies:3},
+      {nick:"默契无双", content:"林雷和贝贝的配合太默契了", tag:"热议", likes:201, replies:10},
+      {nick:"画面感强", content:"盘龙的战斗场面画面感极强", tag:"好评", likes:234, replies:8},
+      {nick:"新发现", content:"每次重温都有新发现", tag:"讨论", likes:167, replies:4},
+      {nick:"动画化", content:"希望盘龙能被改编成动画", tag:"催更", likes:289, replies:21},
+      {nick:"节奏大师", content:"这本书的剧情节奏把控得很好", tag:"理性", likes:156, replies:5},
+      {nick:"向往修真", content:"免费的行情网站WWW下载让我对奇幻修真充满向往", tag:"好评", likes:143, replies:6},
+      {nick:"坚韧精神", content:"林雷的坚韧精神值得学习", tag:"观点", likes:198, replies:4},
+      {nick:"探索欲", content:"盘龙的世界太大了，值得深入探索", tag:"讨论", likes:167, replies:7},
+      {nick:"心都化了", content:"贝贝撒娇的时候真的心都化了", tag:"热门", likes:245, replies:12},
+      {nick:"经典永不过时", content:"免费的行情网站WWW下载经典永不过时", tag:"好评", likes:356, replies:15},
+      {nick:"亲情线", content:"林雷和父亲的亲情线很动人", tag:"催更", likes:178, replies:6},
+      {nick:"二刷党", content:"这是唯一一本让我二刷的小说", tag:"热议", likes:234, replies:9},
+      {nick:"唯一修真", content:"盘龙之后，再无修真？", tag:"观点", likes:456, replies:28},
+      {nick:"期待新作", content:"期待番茄的下一部作品", tag:"催更", likes:167, replies:5}
+    ];
+    // 生成30天内随机时间戳并排序
+    function generateTimestamp(index) {
+      const now = new Date();
+      const base = now.getTime() - index * 3600 * 1000 * (Math.random() * 10 + 2);
+      const d = new Date(base);
+      return d.getFullYear() + '-' + 
+        String(d.getMonth() + 1).padStart(2, '0') + '-' + 
+        String(d.getDate()).padStart(2, '0') + ' ' + 
+        String(d.getHours()).padStart(2, '0') + ':' + 
+        String(d.getMinutes()).padStart(2, '0');
+    }
+    // 渲染评论
+    let html = '';
+    comments.forEach((c, i) => {
+      const avatarChar = c.nick.charAt(0);
+      const time = generateTimestamp(i);
+      html += `
+        <div class="comment-item">
+          <div class="comment-user">
+            <div class="comment-avatar">${avatarChar}</div>
+            <span class="comment-nickname">${c.nick}</span>
+            <span class="comment-time">${time}</span>
+          </div>
+          <span class="comment-tag"><i class="fas fa-tag"></i> ${c.tag}</span>
+          <p class="comment-content">${c.content}</p>
+          <div class="comment-actions">
+            <span><i class="fas fa-reply"></i> 回复</span>
+            <span><i class="fas fa-thumbs-up"></i> ${c.likes}</span>
+            <span><i class="fas fa-comment"></i> ${c.replies}</span>
+          </div>
+        </div>
+      `;
+    });
+    html += `<div class="comment-list-tip">向下滑动查看更多留言 <i class="fas fa-chevron-down"></i></div>`;
+    container.innerHTML = html;
+  })();
+</script>
+</body>
+</html>
